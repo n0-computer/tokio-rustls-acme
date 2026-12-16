@@ -89,7 +89,6 @@ libc = "0.2"
 
 [package.metadata.docs.rs]
 all-features = true
-rustdoc-args = ["--cfg", "doc_auto_cfg"]
 
 [package.metadata.cargo_check_external_types]
 allowed_external_types = [
