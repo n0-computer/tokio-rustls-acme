@@ -163,7 +163,7 @@
 //! [aws-lc-rs]: https://github.com/aws/aws-lc-rs
 
 #![cfg_attr(not(test), deny(clippy::unwrap_used))]
-#![cfg_attr(docsrs, feature(doc_auto_cfg))]
+#![cfg_attr(docsrs, feature(doc_cfg))]
 
 mod acceptor;
 /// ACME server objects and errors (RFC 8555), and the Let's Encrypt directory URLs.
