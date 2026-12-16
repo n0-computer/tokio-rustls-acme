@@ -1,7 +1,7 @@
 //! Crypto backend for the ACME protocol itself: account keys, JWS signing,
 //! external account binding, and digests.
 //!
-//! This is independent of the rustls [`CryptoProvider`](rustls::crypto::CryptoProvider)
+//! This is independent of the rustls [`CryptoProvider`]
 //! used for TLS, but selected by the same crate features: aws-lc-rs when
 //! `tls-aws-lc-rs` is enabled, otherwise ring. aws-lc-rs wins when both are
 //! enabled because rcgen makes the same choice, so every layer agrees. Both

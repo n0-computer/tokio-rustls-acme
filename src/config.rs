@@ -54,7 +54,7 @@ impl AcmeConfig<Infallible, Infallible> {
     /// [RFC213](https://github.com/rust-lang/rfcs/blob/master/text/0213-defaulted-type-params.md)),
     /// [`AcmeConfig::new`] is not (yet) generic over the [`AcmeConfig`]'s type parameters.
     /// An uncached instance of [`AcmeConfig`] with particular type parameters can be created using
-    /// [`NoCache`](crate::caches::NoCache).
+    /// [`NoCache`].
     ///
     /// ```rust,no_run
     /// # use tokio_rustls_acme::AcmeConfig;
